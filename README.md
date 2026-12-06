@@ -3,7 +3,7 @@
 An empirical time-series econometric investigation into the trends, short- and long-run elasticities, and causal dynamics of disaggregated fossil fuel consumption (**oil, natural gas, and coal**) on **carbon dioxide ($\text{CO}_2$) emissions** in Nigeria, grounded in the **Environmental Kuznets Curve (EKC)** and **STIRPAT** frameworks.
 
 [![R](https://img.shields.io/badge/R-4.x-276DC3?logo=r&logoColor=white)](scripts/nigeria_energy_co2_analysis.R)
-[![Method](https://img.shields.io/badge/Method-ARDL%20%7C%20Toda--Yamamoto-1B365D)](reports/Chapter_4_Data_Presentation_and_Analysis.docx)
+[![Method](https://img.shields.io/badge/Method-ARDL%20%7C%20Toda--Yamamoto-1B365D)](reports/Chapter_4_Data_Presentation_and_Analysis.pdf)
 [![Data](https://img.shields.io/badge/Data-World%20Bank%20WDI%20%7C%20U.S.%20EIA-2E6F40)](data/project_dataset_verified.csv)
 
 ---
